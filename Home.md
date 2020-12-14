@@ -9,9 +9,9 @@ https://www.cjtn.xyz
 https://www.suduz.xyz
 
 ## 漫画
-https://www.mhorg.xyz
+https://www.mhfun.xyz
 
-https://www.mh360.xyz
+https://www.mhmix.xyz
 
 https://www.dsmmhh.xyz
 
