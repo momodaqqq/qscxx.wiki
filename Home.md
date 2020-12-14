@@ -1,12 +1,12 @@
 
 ## 在线视频
-https://www.91hihi.xyz
+https://www.cjmh.xyz
 
-https://www.91kf.xyz
+https://www.sudug.xyz
 
-https://www.cjtn.xyz
+https://www.cjnmb.xyz
 
-https://www.suduz.xyz
+https://www.suduiv.xyz
 
 ## 漫画
 https://www.mhfun.xyz
