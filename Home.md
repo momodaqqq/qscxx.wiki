@@ -16,9 +16,9 @@ https://www.mhmix.xyz
 https://www.dsmmhh.xyz
 
 ## 小说
-https://www.grorg.xyz
+https://www.grseo.xyz
 
-https://www.gr170.xyz
+https://www.grtop.xyz
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
