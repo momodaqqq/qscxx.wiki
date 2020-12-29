@@ -1,12 +1,12 @@
 
 ## 在线视频
-https://www.cjmh.xyz
+https://www.suduk.xyz
 
-https://www.sudug.xyz
+https://www.cjwh.xyz
 
-https://www.cjnmb.xyz
+https://www.bibi333.xyz
 
-https://www.suduiv.xyz
+https://www.oneol.xyz
 
 ## 漫画
 https://www.mhfun.xyz
