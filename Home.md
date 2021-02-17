@@ -1,24 +1,24 @@
 
 ## 在线视频
-https://www.one101.xyz
+https://www.cjwh.xyz
 
-https://www.sudug.xyz
+https://www.91qa.xyz
 
-https://www.suduk.xyz
+https://www.91kao.xyz
 
-https://www.onezyz.xyz
+https://www.oneol.xyz
 
 ## 漫画
-https://www.mhorg.xyz
+https://www.mhfun.xyz
 
-https://www.mhmix.xyz
+https://www.dsxyz.xyz
 
-https://www.dstop.xyz
+https://www.mh360.xyz
 
 ## 小说
-https://www.grtop.xyz
+https://www.gr170.xyz
 
-https://www.grseo.xyz
+https://www.grzxc.xyz
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
