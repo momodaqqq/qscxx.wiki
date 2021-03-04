@@ -16,7 +16,7 @@ https://www.dsxyz.xyz
 https://www.mh360.xyz
 
 ## 小说
-https://www.gr170.xyz
+https://www.grseo.xyz
 
 https://www.grzxc.xyz
 
