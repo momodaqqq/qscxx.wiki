@@ -1,24 +1,24 @@
 # _**都无法访问就别用移动网络(移动宽带，移动流量)访问！！**_
 ## 在线视频
-https://www.onezyz.xyz
+https://www.cjrmb.xyz
 
-https://www.suduk.xyz
+https://www.suduz.xyz
 
-https://www.sudug.xyz
+https://www.oneol.xyz
 
-https://www.one101.xyz
+https://www.91qa.xyz
 
 ## 漫画
-https://www.mhorg.xyz
+https://www.mhmax.xyz
 
-https://www.dsseo.xyz
+https://www.dscom.xyz
 
-https://www.mhmix.xyz
+https://www.dsxyz.xyz
 
 ## 小说
-https://www.grtop.xyz
+https://www.grseo.xyz
 
-https://www.grzxc.xyz
+https://www.grorg.xyz
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
