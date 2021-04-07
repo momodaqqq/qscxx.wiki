@@ -11,7 +11,7 @@ https://www.oneol.xyz
 
 https://www.91qa.xyz
 
-### 在线视频移动网络地址
+### 在线视频(移动网络,微信,qq)访问地址
 http://194.36.37.78:8084
 http://194.36.37.78:8086
 
@@ -23,7 +23,7 @@ https://www.mhmax.xyz
 https://www.dscom.xyz
 
 https://www.dsxyz.xyz
-### 漫画移动网络地址
+### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8081
 http://194.36.37.78:8083
 
@@ -34,7 +34,7 @@ https://www.grseo.xyz
 
 https://www.grorg.xyz
 
-### 漫画移动网络地址
+### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.78:8087 
 
 
