@@ -7,6 +7,8 @@ https://www.suduz.xyz
 https://www.oneol.xyz
 
 https://www.91qa.xyz
+# 移动网络地址
+http://194.36.37.78:22
 
 ## 漫画
 https://www.mhmax.xyz
