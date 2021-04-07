@@ -1,4 +1,3 @@
-# _**都无法访问就别用移动网络(移动宽带，移动流量)访问！！**_
 ## 在线视频
 https://www.cjrmb.xyz
 
@@ -7,8 +6,11 @@ https://www.suduz.xyz
 https://www.oneol.xyz
 
 https://www.91qa.xyz
-# 移动网络地址
-http://194.36.37.78:22
+
+### 在线视频移动网络地址
+http://194.36.37.78:8084
+http://194.36.37.78:8086
+
 
 ## 漫画
 https://www.mhmax.xyz
@@ -16,11 +18,21 @@ https://www.mhmax.xyz
 https://www.dscom.xyz
 
 https://www.dsxyz.xyz
+### 漫画移动网络地址
+http://194.36.37.78:8081
+http://194.36.37.78:8083
+
 
 ## 小说
 https://www.grseo.xyz
 
 https://www.grorg.xyz
+
+### 漫画移动网络地址
+http://194.36.37.78:8087 
+
+
+***
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
