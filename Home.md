@@ -3,13 +3,13 @@
 
 ***
 ## 在线视频
-https://www.cjrmb.xyz
+https://www.sudug.xyz
 
-https://www.suduz.xyz
+https://www.one101.xyz
 
-https://www.oneol.xyz
+https://www.suduk.xyz
 
-https://www.91qa.xyz
+https://www.onetgb.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 http://194.36.37.77:8894
@@ -18,9 +18,9 @@ http://194.36.37.76:8896
 ***
 
 ## 漫画
-https://www.mhmax.xyz
+https://www.mhmix.xyz
 
-https://www.dscom.xyz
+https://www.dsseo.xyz
 
 https://www.dsxyz.xyz
 ### 漫画(移动网络,微信,qq)访问地址
@@ -30,9 +30,9 @@ http://194.36.37.76:8083
 ***
 
 ## 小说
-https://www.grseo.xyz
+https://www.grtop.xyz
 
-https://www.grorg.xyz
+https://www.grzxc.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.78:8087 
