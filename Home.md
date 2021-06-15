@@ -3,11 +3,11 @@
 
 ***
 ## 在线视频
-https://www.91qa.xyz
+https://www.suduz.xyz
 
-https://www.oneyi.xyz
+https://www.cjrmb.xyz
 
-https://www.suduiv.xyz
+https://www.suduea.xyz
 
 https://www.oneol.xyz
 
@@ -20,11 +20,11 @@ http://194.36.37.75:8104
 ***
 
 ## 漫画
-https://www.mhorg.xyz (H漫画)
+https://www.mhfun.xyz (H漫画)
 
-https://www.mhmax.xyz (H漫画)
+https://www.mhinfo.xyz (H漫画)
 
-https://www.dstop.xyz (抖手漫画)
+https://www.dsseo.xyz (抖手漫画)
 
 https://www.dscom.xyz (抖手漫画)
 ### 漫画(移动网络,微信,qq)访问地址
@@ -38,9 +38,9 @@ http://194.36.37.77:8883 (抖手漫画)
 ***
 
 ## 小说
-https://www.grseo.xyz
+https://www.grtop.xyz
 
-https://www.grzxc.xyz
+https://www.grorg.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.78:8087 
