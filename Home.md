@@ -43,7 +43,7 @@ https://www.grtop.xyz
 https://www.grorg.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
-http://194.36.37.78:8087 
+http://194.36.37.77:8087 
 
 
 ***
