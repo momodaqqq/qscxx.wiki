@@ -20,11 +20,11 @@ http://194.36.37.74:8124
 ***
 
 ## 漫画
-https://www.mhfun.xyz (H漫画)
+https://www.mhmax.xyz (H漫画)
 
-https://www.mhinfo.xyz (H漫画)
+https://www.mhmix.xyz (H漫画)
 
-https://www.dsseo.xyz (抖手漫画)
+https://www.dstop.xyz (抖手漫画)
 
 https://www.dscom.xyz (抖手漫画)
 ### 漫画(移动网络,微信,qq)访问地址
