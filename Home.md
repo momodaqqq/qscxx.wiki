@@ -3,13 +3,13 @@
 
 ***
 ## 在线视频
-https://www.suduz.xyz
+https://www.sudug.xyz
 
-https://www.cjrmb.xyz
+https://www.suduk.xyz
 
-https://www.suduea.xyz
+https://www.suduiv.xyz
 
-https://www.oneol.xyz
+https://www.one101.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 http://194.36.37.76:8124
@@ -38,9 +38,9 @@ http://194.36.37.75:8883 (抖手漫画)
 ***
 
 ## 小说
-https://www.grtop.xyz
+https://www.grseo.xyz
 
-https://www.grorg.xyz
+https://www.grzxc.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.77:8087 
