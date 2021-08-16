@@ -25,7 +25,7 @@ https://www.mhorg.xyz (H漫画)
 
 https://www.mhinfo.xyz (H漫画)
 
-https://www.dstop.xyz (抖手漫画)
+https://www.dsseo.xyz (抖手漫画)
 
 https://www.dscom.xyz (抖手漫画)
 ### 漫画(移动网络,微信,qq)访问地址
@@ -39,7 +39,7 @@ http://194.36.37.78:8103 (抖手漫画)
 ***
 
 ## 小说
-https://www.grseo.xyz
+https://www.grtop.xyz
 
 https://www.grzxc.xyz
 
