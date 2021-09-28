@@ -21,19 +21,19 @@ http://161.8.184.132:8104
 ***
 
 ## 漫画
-https://www.mhmix.xyz (H漫画)
+https://www.mhmix.xyz
 
-https://www.mhmax.xyz (H漫画)
+https://www.mhmax.xyz
 
-https://www.dstop.xyz (抖手漫画)
+https://www.dstop.xyz
 
-https://www.dsnet.xyz (抖手漫画)
+https://www.dsnet.xyz
 ### 漫画(移动网络,微信,qq)访问地址
-http://194.36.37.78:8101 (H漫画)
+http://194.36.37.78:8101
 
-http://194.36.37.76:8103 (H漫画)
+http://194.36.37.76:8103
 
-http://194.36.37.75:8103 (抖手漫画)
+http://194.36.37.75:8103
 
 
 ***
