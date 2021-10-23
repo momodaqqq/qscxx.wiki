@@ -21,11 +21,11 @@ http://161.8.184.133:8204
 ***
 
 ## 漫画
-https://www.dscom.xyz
+https://www.dsnet.xyz
 
-https://www.dsseo.xyz
+https://www.dstop.xyz
 
-https://www.mhinfo.xyz
+https://www.mhmax.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8101
@@ -38,9 +38,9 @@ http://194.36.37.76:8171
 ***
 
 ## 小说
-https://www.grzxc.xyz
+https://www.grtop.xyz
 
-https://www.grqq.xyz
+https://www.grseo.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.77:8087 
