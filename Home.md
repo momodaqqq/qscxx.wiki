@@ -3,13 +3,13 @@
 
 ***
 ## 在线视频
-https://www.one101.xyz
+https://www.cjrr.xyz
 
-https://www.onetgb.xyz
+https://www.oneol.xyz
 
-https://www.91qa.xyz
+https://www.91hihi.xyz
 
-https://www.suduea.xyz
+https://www.oneyi.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 http://161.8.184.132:8234
@@ -21,18 +21,18 @@ http://161.8.184.132:8244
 ***
 
 ## 漫画
-https://www.dsnet.xyz
+https://www.dsseo.xyz
 
-https://www.dstop.xyz
+https://www.mhinfo.xyz
 
-https://www.mhmax.xyz
+https://www.mhmix.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8101
 
 http://194.36.37.78:8181
 
-http://194.36.37.77:8181
+http://194.36.37.76:8181
 
 
 ***
