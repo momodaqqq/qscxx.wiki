@@ -3,7 +3,7 @@
 
 ***
 ## 在线视频
-https://www.cjrr.xyz
+https://www.cjii.xyz
 
 https://www.oneol.xyz
 
