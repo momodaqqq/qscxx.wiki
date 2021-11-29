@@ -5,7 +5,7 @@
 ## 在线视频
 https://www.cjii.xyz
 
-https://www.oneol.xyz
+https://www.qscxx.icu
 
 https://www.91hihi.xyz
 
