@@ -5,16 +5,14 @@
 ## 在线视频
 https://www.cjii.xyz
 
-https://www.qscxx.icu
-
 https://www.91hihi.xyz
 
-https://www.oneyi.xyz
+https://www.qscxx.icu  （通道2）
+
 
 ### 在线视频(移动网络,微信,qq)访问地址
 http://161.8.184.133:8274
 http://161.8.184.132:8274
-
 http://161.8.184.131:8274
 
 ***
@@ -28,9 +26,7 @@ https://www.mhmix.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8101
-
 http://194.36.37.78:8191
-
 http://194.36.37.77:8191
 
 
