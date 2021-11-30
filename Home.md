@@ -7,7 +7,7 @@ https://www.cjii.xyz
 
 https://www.91hihi.xyz
 
-https://www.qscxx.icu  （通道2）
+https://www.qscxx.icu  （线路2）
 
 
 ### 在线视频(移动网络,微信,qq)访问地址
