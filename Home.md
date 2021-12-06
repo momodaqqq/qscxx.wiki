@@ -20,11 +20,11 @@ http://161.8.184.131:8274
 ***
 
 ## 漫画
-https://www.dsseo.xyz
+https://www.mhmix.xyz
 
 https://www.mhinfo.xyz
 
-https://www.mhmix.xyz
+https://www.mhuu.xyz （线路2）
 
 ### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8101
@@ -39,7 +39,9 @@ http://194.36.37.77:8191
 ## 小说
 https://www.grtop.xyz
 
-https://www.grseo.xyz
+https://www.grseo.xyz 
+
+https://www.grlll.xyz （线路2）
 
 ### 小说(移动网络,微信,qq)访问地址
 http://194.36.37.76:8087 
