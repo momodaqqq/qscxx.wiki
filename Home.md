@@ -39,10 +39,9 @@ https://www.grtop.xyz
 
 https://www.grseo.xyz 
 
-https://www.grll.xyz （线路2）
-
 ### 小说(移动网络,微信,qq)访问地址
-http://194.36.37.76:8087 
+
+https://www.grll.xyz （线路2）
 
 
 ***
