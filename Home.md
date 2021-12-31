@@ -7,7 +7,7 @@ https://www.cjyy.xyz
 
 https://www.cjoo.xyz
 
-https://www.qscxx.icu  （线路2）
+https://www.cjaa.xyz （线路2）
 
 
 ### 在线视频(移动网络,微信,qq)访问地址
