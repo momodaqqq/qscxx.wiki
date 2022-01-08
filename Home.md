@@ -3,11 +3,11 @@
 
 ***
 ## 在线视频
-https://www.cjyy.xyz
+https://www.cjuu.xyz
 
-https://www.cjoo.xyz
+https://www.cjww.xyz
 
-https://www.cjaa.xyz （线路2）
+https://www.cjss.xyz （线路2）
 
 
 ### 在线视频(移动网络,微信,qq)访问地址
@@ -20,11 +20,11 @@ http://194.36.37.77:8314
 ***
 
 ## 漫画
-https://www.mhorg.xyz
+https://www.dsnet.xyz
 
-https://www.mhmax.xyz
+https://www.dstop.xyz
 
-https://www.mhww.xyz （线路2）
+https://www.mhuu.xyz （线路2）
 
 ### 漫画(移动网络,微信,qq)访问地址
 http://194.36.37.78:8101
@@ -35,13 +35,13 @@ http://194.36.37.75:8191
 ***
 
 ## 小说
-https://www.grzxc.xyz
+https://www.grorg.xyz
 
-https://www.grhxs.xyz
+https://www.grseo.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
-https://www.grhh.xyz （线路2）
+https://www.grll.xyz （线路2）
 
 
 ***
