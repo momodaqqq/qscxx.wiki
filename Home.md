@@ -9,7 +9,6 @@ https://www.cjww.xyz
 
 https://www.cjss.xyz （线路2）
 
-
 ### 在线视频(移动网络,微信,qq)访问地址
 http://194.36.37.75:8314
 
@@ -24,12 +23,13 @@ https://www.dsnet.xyz
 
 https://www.dstop.xyz
 
-https://www.mhuu.xyz （线路2）
-
 ### 漫画(移动网络,微信,qq)访问地址
+
+https://www.mhuu.xyz
+
 http://194.36.37.78:8101
 
-http://194.36.37.75:8191
+http://194.36.37.74:8191
 
 
 ***
@@ -41,7 +41,7 @@ https://www.grseo.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
-https://www.grll.xyz （线路2）
+https://www.grll.xyz 
 
 
 ***
