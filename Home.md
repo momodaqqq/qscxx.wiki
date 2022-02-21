@@ -10,11 +10,10 @@ https://www.cjyy.xyz
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.cjaa.xyz
 
-http://194.36.37.78:8324
+https://www.cjss.xyz
 
-http://194.36.37.78:8334
+https://www.cjdd.xyz
 
-http://194.36.37.76:8334
 
 ***
 
@@ -27,9 +26,7 @@ https://www.mhorg.xyz
 
 https://www.mhww.xyz
 
-http://194.36.37.76:8201
-
-http://194.36.37.78:8211
+https://www.mhuu.xyz
 
 
 ***
