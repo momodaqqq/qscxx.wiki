@@ -18,27 +18,27 @@ https://www.cjdd.xyz
 ***
 
 ## 漫画
-https://www.dscom.xyz
+https://www.dstop.xyz
 
-https://www.mhorg.xyz
+https://www.dsnet.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.xyz
+https://www.mhxx.xyz
 
-https://www.mhuu.xyz
+https://www.mhaa.xyz
 
 
 ***
 
 ## 小说
-https://www.grzxc.xyz
+https://www.grorg.xyz
 
-https://www.grhxs.xyz
+https://www.grtop.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
-https://www.grhh.xyz 
+https://www.grll.xyz 
 
 
 ***
