@@ -3,9 +3,9 @@
 
 ***
 ## 在线视频
-https://www.cjoo.xyz
+https://www.cjii.xyz
 
-https://www.cjyy.xyz
+https://www.onetgb.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.cjaa.xyz
