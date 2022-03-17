@@ -8,7 +8,7 @@ https://www.cj02.xyz
 https://www.cjyy.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjaa.xyz
+https://www.cjvu.xyz
 
 https://www.cjss.xyz
 
