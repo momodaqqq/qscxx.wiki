@@ -10,7 +10,7 @@ https://www.cjyy.xyz
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.cj02.xyz
 
-https://www.cjbj.xyz
+https://www.cjvu.xyz
 
 
 
