@@ -3,41 +3,41 @@
 
 ***
 ## 在线视频
-https://www.cj02.xyz
+https://www.onezyz.xyz
 
-https://www.cjyy.xyz
+https://www.91qa.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjbj.xyz
+https://www.cjun.xyz
 
-https://www.cjvu.xyz
+https://www.cjuj.xyz
 
 
 
 ***
 
 ## 漫画
-https://www.dstop.xyz
+https://www.mhorg.xyz
 
-https://www.dsnet.xyz
+https://www.dscom.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 
-https://www.mhxx.xyz
+https://www.mhww.xyz
 
-https://www.mhaa.xyz
+https://www.mhuu.xyz
 
 
 ***
 
 ## 小说
-https://www.grorg.xyz
+https://www.grseo.xyz
 
-https://www.grtop.xyz
+https://www.grzxc.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
-https://www.grll.xyz 
+https://www.grhh.xyz 
 
 
 ***
