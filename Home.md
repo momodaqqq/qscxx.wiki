@@ -3,37 +3,37 @@
 
 ***
 ## 在线视频
-https://www.onezyz.xyz
+https://www.onetgb.xyz
 
-https://www.91qa.xyz
+https://www.suduiv.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjun.xyz
+https://www.cjvu.xyz
 
-https://www.cjuj.xyz
+https://www.cjbj.xyz
 
 
 
 ***
 
 ## 漫画
-https://www.mhorg.xyz
+https://www.mhseo.xyz
 
-https://www.dscom.xyz
+https://www.dsnet.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.xyz
+https://www.mhaa.xyz
 
-https://www.mhuu.xyz
+https://www.mhxx.xyz
 
 
 ***
 
 ## 小说
-https://www.grseo.xyz
+https://www.grhxs.xyz
 
-https://www.grzxc.xyz
+https://www.grtop.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
