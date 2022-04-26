@@ -37,7 +37,7 @@ https://www.grtop.xyz
 
 ### 小说(移动网络,微信,qq)访问地址
 
-https://www.grhh.xyz 
+https://www.grll.xyz 
 
 
 ***
