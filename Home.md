@@ -23,7 +23,7 @@ https://www.dsnet.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 
-https://www.mhaa.xyz
+https://www.mhww.xyz
 
 https://www.mhxx.xyz
 
