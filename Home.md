@@ -17,9 +17,9 @@ https://www.cjbj.xyz
 ***
 
 ## 漫画
-https://www.mhseo.xyz
+https://www.dscom.xyz
 
-https://www.dsnet.xyz
+https://www.mhorg.xyz
 
 ### 漫画(移动网络,微信,qq)访问地址
 
