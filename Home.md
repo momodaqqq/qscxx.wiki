@@ -8,9 +8,9 @@ https://www.onetgb.xyz
 https://www.suduiv.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjvu.xyz
+https://www.cjun.xyz
 
-https://www.cjbj.xyz
+https://www.cjuj.xyz
 
 
 
