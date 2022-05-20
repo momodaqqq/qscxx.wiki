@@ -3,9 +3,9 @@
 
 ***
 ## 在线视频
-https://www.onetgb.xyz
+https://www.cjoo.xyz
 
-https://www.suduiv.xyz
+https://www.cjuu.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.cjun.xyz
