@@ -16,12 +16,12 @@ https://www.cjuj.xyz
 
 ***
 
-## 漫画
+## 刺激漫画
 https://www.dscom.xyz
 
 https://www.mhorg.xyz
 
-### 漫画(移动网络,微信,qq)访问地址
+### 刺激漫画(移动网络,微信,qq)访问地址
 
 https://www.mhww.xyz
 
