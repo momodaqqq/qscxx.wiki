@@ -30,12 +30,12 @@ https://www.mhxx.xyz
 
 ***
 
-## 音频小说
+## 小说与音频小说
 https://www.grhxs.xyz
 
 https://www.grtop.xyz
 
-### 音频小说(移动网络,微信,qq)访问地址
+### 小说与音频小说(移动网络,微信,qq)访问地址
 
 https://www.grll.xyz 
 
