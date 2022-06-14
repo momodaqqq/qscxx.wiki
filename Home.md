@@ -4,12 +4,12 @@
 
 ***
 ## 在线视频
-https://www.cjoo.xyz
+https://www.cjyy.xyz
 
-https://www.cjuu.xyz
+https://www.91qa.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjun.xyz
+https://www.cjoi.xyz
 
 https://www.cjuj.xyz
 
@@ -18,27 +18,27 @@ https://www.cjuj.xyz
 ***
 
 ## 刺激漫画
-https://www.dscom.xyz
+https://www.mhseo.xyz
 
-https://www.mhorg.xyz
+https://www.dsnet.xyz
 
 ### 刺激漫画(移动网络,微信,qq)访问地址
 
 https://www.mhww.xyz
 
-https://www.mhxx.xyz
+https://www.mhuu.xyz
 
 
 ***
 
 ## 小说与音频小说
-https://www.grhxs.xyz
+https://www.grset.xyz
 
-https://www.grtop.xyz
+https://www.grqq.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://www.grll.xyz 
+https://www.grhh.xyz 
 
 
 ***
