@@ -4,9 +4,9 @@
 
 ***
 ## 在线视频
-https://www.cjyy.xyz
+https://www.cjii.xyz
 
-https://www.91qa.xyz
+https://www.cjww.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.cjun.xyz
@@ -18,23 +18,23 @@ https://www.cjbj.xyz
 ***
 
 ## 刺激漫画
-https://www.mhseo.xyz
+https://www.dscom.xyz
 
-https://www.dsnet.xyz
+https://www.mhorg.xyz
 
 ### 刺激漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.xyz
+https://www.mhaa.xyz
 
-https://www.mhuu.xyz
+https://www.mhww.xyz
 
 
 ***
 
 ## 小说与音频小说
-https://www.grset.xyz
+https://www.grtop.xyz
 
-https://www.grqq.xyz
+https://www.grorg.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
