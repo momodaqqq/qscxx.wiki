@@ -9,9 +9,9 @@ https://www.cjyy.xyz
 https://www.91qa.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjoi.xyz
+https://www.cjun.xyz
 
-https://www.cjuj.xyz
+https://www.cjbj.xyz
 
 
 
