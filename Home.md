@@ -4,41 +4,41 @@
 
 ***
 ## 在线视频
-https://www.onezyz.xyz
+https://www.onetgb.xyz
 
-https://www.suduiv.xyz
+https://www.91qa.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjun.xyz
+https://www.cjoi.xyz
 
-https://www.cjbj.xyz
+https://www.cjuj.xyz
 
 
 
 ***
 
-## 刺激漫画
-https://www.dsnet.xyz
-
+## H漫画
 https://www.mhorg.xyz
 
-### 刺激漫画(移动网络,微信,qq)访问地址
+https://www.dscom.xyz
 
-https://www.mhxx.xyz
+### H漫画(移动网络,微信,qq)访问地址
 
 https://www.mhww.xyz
+
+https://www.mhaa.xyz
 
 
 ***
 
 ## 小说与音频小说
-https://www.grqq.xyz
+https://www.grorg.xyz
 
-https://www.grseo.xyz
+https://www.grtop.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://www.grhh.xyz 
+https://www.grll.xyz 
 
 
 ***
