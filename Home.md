@@ -18,7 +18,7 @@ https://www.cjuj.xyz
 ***
 
 ## H漫画
-https://www.mhorg.xyz
+https://www.mhmix.xyz
 
 https://www.dscom.xyz
 
