@@ -24,7 +24,7 @@ https://www.dscom.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhuu.xyz
+https://www.mhxx.xyz
 
 https://www.mhaa.xyz
 
