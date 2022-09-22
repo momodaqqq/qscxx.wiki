@@ -4,9 +4,9 @@
 
 ***
 ## 在线视频
-https://www.cjyy.xyz
+https://cjyy.xyz
 
-https://www.91hihi.xyz
+https://91hihi.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 https://cjuj.xyz
