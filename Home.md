@@ -38,7 +38,7 @@ https://www.grtop.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://www.grll.xyz 
+https://grhh.xyz 
 
 
 ***
