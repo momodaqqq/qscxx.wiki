@@ -4,14 +4,14 @@
 
 ***
 ## 在线视频
-https://www.onetgb.xyz
+https://www.cjyy.xyz
 
-https://www.91qa.xyz
+https://www.91hihi.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.cjun.xyz
+https://cjuj.xyz
 
-https://www.cjuj.xyz
+https://cjvu.xyz
 
 
 
@@ -24,9 +24,9 @@ https://www.dscom.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.xyz
+https://www.mhtop.top
 
-https://www.mhxx.xyz
+https://www.mhkfc.top
 
 
 ***
