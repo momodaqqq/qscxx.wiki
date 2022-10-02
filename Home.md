@@ -42,6 +42,8 @@ https://grhh.xyz
 
 
 ***
+https://github.com/momodaqqq/qscxx/wiki
+***
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
