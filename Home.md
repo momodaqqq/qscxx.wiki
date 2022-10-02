@@ -4,7 +4,7 @@
 
 ***
 ## 在线视频
-https://cjyy.xyz
+https://suduz.xyz
 
 https://91hihi.xyz
 
@@ -20,7 +20,7 @@ https://cjvu.xyz
 ## H漫画
 https://www.mhoppo.top
 
-https://www.mhseo.xyz
+https://mhseo.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
@@ -32,9 +32,9 @@ https://www.mhkfc.top
 ***
 
 ## 小说与音频小说
-https://www.grorg.xyz
+https://grset.xyz
 
-https://www.grtop.xyz
+https://grqq.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
