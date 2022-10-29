@@ -24,7 +24,7 @@ https://dsduy.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.top
+https://www.mhww.xyz
 
 https://www.mhkfc.top
 
