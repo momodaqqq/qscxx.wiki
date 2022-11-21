@@ -4,12 +4,12 @@
 
 ***
 ## 在线视频
-https://suduea.xyz
+https://onezyz.xyz
 
-https://suduiv.xyz
+https://onetgb.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://cjun.xyz
+https://cjuj.xyz
 
 https://cjvu.xyz
 
@@ -18,13 +18,13 @@ https://cjvu.xyz
 ***
 
 ## H漫画
-https://www.mhmi.top
+https://www.mhoppo.top
 
-https://dsduy.xyz
+https://dscom.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhww.xyz
+https://www.mhtop.top
 
 https://www.mhkfc.top
 
@@ -32,13 +32,13 @@ https://www.mhkfc.top
 ***
 
 ## 小说与音频小说
-https://grhxs.xyz
+https://www.grtop.xyz
 
-https://grseo.xyz
+https://www.grorg.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://grll.xyz 
+https://grhh.xyz 
 
 
 ***
