@@ -27,7 +27,7 @@ https://dscom.xyz
 
 https://www.mhtop.top
 
-https://www.mhkfc.top
+https://mhkfc.top
 
 
 ***
