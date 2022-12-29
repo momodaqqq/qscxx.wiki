@@ -25,9 +25,9 @@ https://mhmix.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://mhww.top
+https://www.mhktv.top
 
-https://mhzzz.xyz
+https://www.mhdnf.top
 
 
 ***
