@@ -21,19 +21,19 @@ https://cjvu.xyz
 ## H漫画
 https://www.mhoppo.top
 
-https://dscom.xyz
+https://mhmix.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
 https://mhww.top
 
-https://mhkfc.top
+https://mhzzz.xyz
 
 
 ***
 
 ## 小说与音频小说
-https://grtop.xyz
+https://grseo.xyz
 
 https://grorg.xyz
 
