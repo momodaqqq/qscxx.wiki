@@ -21,7 +21,7 @@ https://cjvu.xyz
 ## H漫画
 https://www.mhoppo.top
 
-https://mhmix.xyz
+https://dsnet.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
