@@ -19,7 +19,7 @@ https://cjvu.xyz
 ***
 
 ## H漫画
-https://www.mhoppo.top
+https://mhorg.xyz
 
 https://dsnet.xyz
 
