@@ -33,13 +33,13 @@ https://www.mhdnf.xyz
 ***
 
 ## 小说与音频小说
-https://grseo.xyz
+https://grzxc.xyz
 
-https://grorg.xyz
+https://grhxs.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://grhh.xyz 
+https://grll.xyz 
 
 
 ***
