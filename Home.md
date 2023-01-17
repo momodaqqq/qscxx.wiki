@@ -10,9 +10,9 @@ https://cjaa.xyz
 https://cjoo.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://cjuj.xyz
+https://www.one223.xyz
 
-https://cjvu.xyz
+https://cjun.xyz
 
 
 
