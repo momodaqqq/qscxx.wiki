@@ -5,7 +5,7 @@
 
 ***
 ## 在线视频
-https://onezyz.xyz
+https://cjrmb.xyz
 
 https://onetgb.xyz
 
@@ -27,7 +27,7 @@ https://dsnet.xyz
 
 https://www.mhatm.xyz
 
-https://www.mhnfc.xyz
+https://mhnfc.xyz
 
 
 ***
@@ -46,11 +46,11 @@ https://grhh.xyz
 
 ## 高清合集下载资源
 
-https://fuli001.top/
+https://fuli001.top
 
 ### 高清合集下载资源(移动网络,微信,qq)访问地址
 
-https://fuli111111.top/
+https://fuli111111.top
 
 ***
 
