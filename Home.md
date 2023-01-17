@@ -33,7 +33,7 @@ https://www.mhdnf.xyz
 ***
 
 ## 小说与音频小说
-https://grzxc.xyz
+https://www.grqq.xyz
 
 https://grhxs.xyz
 
