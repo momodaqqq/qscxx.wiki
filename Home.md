@@ -5,9 +5,9 @@
 
 ***
 ## 在线视频
-https://cjrmb.xyz
+https://cjaa.xyz
 
-https://onetgb.xyz
+https://cjoo.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
 https://cjuj.xyz
@@ -19,15 +19,15 @@ https://cjvu.xyz
 ***
 
 ## H漫画
-https://mhorg.xyz
+https://mhhanman.xyz
 
-https://dsnet.xyz
+https://mhasd.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
 https://www.mhatm.xyz
 
-https://mhnfc.xyz
+https://www.mhdnf.xyz
 
 
 ***
