@@ -12,7 +12,7 @@ https://cjoo.xyz
 ### 在线视频(移动网络,微信,qq)访问地址
 https://www.one223.xyz
 
-https://cjun.xyz
+https://www.one678.xyz
 
 
 
@@ -33,7 +33,7 @@ https://www.mhdnf.xyz
 ***
 
 ## 小说与音频小说
-https://www.grqq.xyz
+https://grqq.xyz
 
 https://grhxs.xyz
 
