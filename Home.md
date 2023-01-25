@@ -10,7 +10,7 @@ https://cjaa.xyz
 https://cjoo.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.one223.xyz
+https://one223.xyz
 
 https://www.one678.xyz
 
@@ -50,7 +50,7 @@ https://fuli001.top
 
 ### 高清合集下载资源(移动网络,微信,qq)访问地址
 
-https://fuli111111.top
+https://www.fuli111111.top
 
 ***
 
