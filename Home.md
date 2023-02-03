@@ -5,7 +5,7 @@
 
 ***
 ## 在线视频
-https://cjaa.xyz
+https://cjrr.xyz
 
 https://cjoo.xyz
 
