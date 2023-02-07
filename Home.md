@@ -46,11 +46,11 @@ https://grll.xyz
 
 ## 高清合集下载资源
 
-https://fuli002.top
+https://fulixxx.xyz
 
 ### 高清合集下载资源(移动网络,微信,qq)访问地址
 
-https://www.fuli111111.top
+https://www.fulizzz.xyz
 
 ***
 
