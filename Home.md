@@ -5,12 +5,12 @@
 
 ***
 ## 在线视频
-https://cjrr.xyz
+https://cjii.xyz
 
-https://cjoo.xyz
+https://91hihi.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://one223.xyz
+https://www.onenfc.xyz
 
 https://www.one678.xyz
 
@@ -19,28 +19,28 @@ https://www.one678.xyz
 ***
 
 ## H漫画
-https://mhhanman.xyz
+https://dsnet.xyz
 
-https://mhasd.xyz
+https://dsduy.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhdnf.xyz
-
 https://www.mhktv.xyz
+
+https://www.mhww.xyz
 
 
 
 ***
 
 ## 小说与音频小说
-https://grcom.xyz
+https://grorg.xyz
 
-https://grhxs.xyz
+https://grtop.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://grll.xyz 
+https://grhh.xyz 
 
 
 ***
