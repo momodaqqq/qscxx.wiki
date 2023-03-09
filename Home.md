@@ -10,9 +10,9 @@ https://cjii.xyz
 https://91hihi.xyz
 
 ### 在线视频(移动网络,微信,qq)访问地址
-https://www.onenfc.xyz
+https://onenfc.xyz
 
-https://www.one678.xyz
+https://one678.xyz
 
 
 
@@ -27,7 +27,7 @@ https://dsduy.xyz
 
 https://www.mhktv.xyz
 
-https://www.mhww.xyz
+https://mhdnf.xyz
 
 
 ***
@@ -56,7 +56,7 @@ https://fulixxx.xyz
 
 ### 高清合集下载资源(移动网络,微信,qq)访问地址
 
-https://www.fulizzz.xyz
+https://fulizzz.xyz
 
 ***
 
