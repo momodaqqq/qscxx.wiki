@@ -1,6 +1,6 @@
 # 建议最好一定必须收藏当前网址到收藏夹
 # [_不推荐_]使用[移动网络访问]
-# 推荐使用[火狐浏览器](https://a.app.qq.com/o/simple.jsp?pkgname=org.mozilla.firefox)
+# 推荐使用[chrome浏览器](https://sj.qq.com/appdetail/com.android.chrome)
 
 
 ***
