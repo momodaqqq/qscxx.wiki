@@ -52,7 +52,7 @@ https://grhh.xyz
 
 ## 高清合集下载资源
 
-https://fulixxx.xyz
+https://www.fuliccc.xyz
 
 ### 高清合集下载资源(移动网络,微信,qq)访问地址
 
