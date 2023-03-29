@@ -4,13 +4,13 @@
 
 
 ***
-## 在线视频
-https://cjii.xyz
+## 长久在线视频
+https://cj02.xyz
 
-https://91hihi.xyz
+https://cjoo.xyz
 
-### 在线视频(移动网络,微信,qq)访问地址
-https://cjvu.xyz
+### 长久在线视频(移动网络,微信,qq)访问地址
+https://www.cjxxx.xyz
 
 https://cjun.xyz
 
@@ -32,10 +32,13 @@ https://mhdnf.xyz
 
 ***
 ## 被窝动画
-https://www.bwdh000.xyz
+https://www.bwdh333.xyz
 
 https://www.bwdh111.xyz
 
+### 被窝动画(移动网络,微信,qq)访问地址
+
+https://www.bwdh555.xyz 
 ***
 
 ## 小说与音频小说
