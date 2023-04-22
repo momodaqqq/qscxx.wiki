@@ -42,9 +42,9 @@ https://www.bwdh555.xyz
 ***
 
 ## 小说与音频小说
-https://grhxs.xyz
+https://www.grnew.xyz
 
-https://grcom.xyz
+https://grlive.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
