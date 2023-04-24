@@ -5,12 +5,12 @@
 
 ***
 ## 长久在线视频
-https://cj02.xyz
+https://cjww.xyz
 
-https://cjoo.xyz
+https://cjrmb.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
-https://www.cjxxx.xyz
+https://www.cjooo.xyz
 
 https://cjun.xyz
 
@@ -32,13 +32,13 @@ https://www.mhatm.top
 
 ***
 ## 被窝动画
-https://www.bwdh333.xyz
-
 https://www.bwdh111.xyz
+
+https://www.bwdh000.xyz
 
 ### 被窝动画(移动网络,微信,qq)访问地址
 
-https://www.bwdh555.xyz 
+https://www.bwdh444.xyz 
 ***
 
 ## 小说与音频小说
