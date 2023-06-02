@@ -19,15 +19,15 @@ https://cjxxx.xyz
 ***
 
 ## H漫画
-https://www.mhoppo.top
+https://dsseo.xyz
 
-https://www.mhmi.top
+https://mhorg.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhnfc.top
+https://www.mhdnf.top
 
-https://www.mhatm.top
+https://www.mhktv.top
 
 
 ***
