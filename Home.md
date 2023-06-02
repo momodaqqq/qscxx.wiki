@@ -42,13 +42,13 @@ https://www.bwdh444.xyz
 ***
 
 ## 小说与音频小说
-https://www.grnew.xyz
+https://grcom.xyz
 
-https://grlive.xyz
+https://www.grorg.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://grhh.xyz 
+https://grll.xyz
 
 
 ***
