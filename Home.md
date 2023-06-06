@@ -10,7 +10,7 @@ https://cjoo.xyz
 https://suduea.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
-https://www.cjppp.xyz
+https://www.cjvu.xyz
 
 https://cjxxx.xyz
 
