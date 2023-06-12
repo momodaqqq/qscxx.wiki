@@ -12,7 +12,7 @@ https://suduea.xyz
 ### 长久在线视频(移动网络,微信,qq)访问地址
 https://www.cjvu.xyz
 
-https://cjxxx.xyz
+https://cjun.xyz
 
 
 
@@ -25,9 +25,9 @@ https://mhorg.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhdnf.top
+https://mhww.xyz
 
-https://www.mhktv.top
+https://www.mhnfc.top
 
 
 ***
