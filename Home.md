@@ -51,18 +51,6 @@ https://www.grorg.xyz
 https://gr985.xyz
 
 
-***
-
-## 高清合集下载资源
-
-https://www.fuli002.top
-
-### 高清合集下载资源(移动网络,微信,qq)访问地址
-
-https://www.fulivvv.xyz
-
-***
-
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
 
 发送任意内容邮件到 邮箱二: bang985211@gmail.com（棒985211） 获得即可最新地址！
