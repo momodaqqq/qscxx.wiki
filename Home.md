@@ -25,7 +25,7 @@ https://mhorg.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://mhww.xyz
+https://www.mhdnf.xyz
 
 https://www.mhnfc.top
 
