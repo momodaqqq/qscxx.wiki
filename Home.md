@@ -42,13 +42,13 @@ https://www.bwdh555.xyz
 ***
 
 ## 小说与音频小说
-https://grcom.xyz
+https://grnew.xyz
 
-https://www.grorg.xyz
+https://www.grhxs.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://gr985.xyz
+https://gr211.xyz
 
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
