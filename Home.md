@@ -5,14 +5,14 @@
 
 ***
 ## 长久在线视频
-https://cjoo.xyz
+https://suduiv.xyz
 
-https://suduea.xyz
+https://91hihi.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
-https://www.cjvu.xyz
+https://www.cjed.xyz
 
-https://cjun.xyz
+https://www.cjun.xyz
 
 
 
