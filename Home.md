@@ -19,15 +19,15 @@ https://cjun.xyz
 ***
 
 ## H漫画
-https://dsseo.xyz
+https://mhasd.xyz
 
-https://mhorg.xyz
+https://dsnet.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
 
-https://www.mhdnf.xyz
+https://www.manhua44.xyz
 
-https://www.mhnfc.top
+https://www.mhatm.top
 
 
 ***
