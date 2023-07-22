@@ -24,8 +24,7 @@ https://mhasd.xyz
 https://dsnet.xyz
 
 ### H漫画(移动网络,微信,qq)访问地址
-
-https://www.manhua44.xyz
+  
 
 https://www.mhatm.top
 
