@@ -38,7 +38,7 @@ https://www.hanime4.me
 
 ### 被窝动画(移动网络,微信,qq)访问地址
 
-https://www.bwdh444.xyz 
+https://www.bwdh666.xyz 
 ***
 
 ## 小说与音频小说
