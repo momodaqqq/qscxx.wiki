@@ -19,9 +19,9 @@ https://www.cjun.xyz
 ***
 
 ## H漫画
-https://mhasd.xyz
+https://mhmi.top
 
-https://dsnet.xyz
+https://mhoppo.top
 
 ### H漫画(移动网络,微信,qq)访问地址
 https://www.manhua44.xyz
