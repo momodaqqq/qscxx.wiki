@@ -5,12 +5,12 @@
 
 ***
 ## 长久在线视频
-https://suduiv.xyz
+https://cjww.xyz
 
-https://91hihi.xyz
+https://suduz.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
-https://www.cjqa.xyz
+https://www.cjed.xyz
 
 https://www.cjun.xyz
 
@@ -32,23 +32,23 @@ https://www.manhua55.xyz
 
 ***
 ## 被窝动画
-https://www.bwdh111.xyz
+https://www.bwdh000.xyz
 
-https://www.hanime4.me
+https://www.hanime7.me
 
 ### 被窝动画(移动网络,微信,qq)访问地址
 
-https://www.bwdh666.xyz 
+https://www.bwdh985.xyz 
 ***
 
 ## 小说与音频小说
-https://grnew.xyz
+https://grcom.xyz
 
-https://www.grhxs.xyz
+https://www.grlive.xyz
 
 ### 小说与音频小说(移动网络,微信,qq)访问地址
 
-https://gr211.xyz
+https://gr985.xyz
 
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
