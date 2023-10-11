@@ -19,7 +19,7 @@ https://www.cjun.xyz
 ***
 
 ## H漫画
-https://www.mhhanman.xyz
+https://www.mhdao.xyz
 
 https://www.dsseo.xyz
 
@@ -32,7 +32,7 @@ https://www.manhua44.xyz
 
 ***
 ## 被窝动画
-https://www.bwdh000.xyz
+https://www.bwdh333.xyz
 
 https://www.hanime7.me
 
