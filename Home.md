@@ -5,9 +5,9 @@
 
 ***
 ## 长久在线视频
-https://cjww.xyz
+https://www.cjrr.xyz
 
-https://suduz.xyz
+https://www.suduea.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
 https://www.cjed.xyz
