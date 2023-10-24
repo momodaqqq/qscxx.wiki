@@ -5,7 +5,7 @@
 
 ***
 ## 长久在线视频
-https://www.cjrr.xyz
+https://www.cj02.xyz
 
 https://www.suduea.xyz
 
