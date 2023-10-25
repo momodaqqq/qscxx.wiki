@@ -7,7 +7,7 @@
 ## 长久在线视频
 https://www.cj02.xyz
 
-https://www.suduea.xyz
+https://www.cjoo.xyz
 
 ### 长久在线视频(移动网络,微信,qq)访问地址
 https://www.cjed.xyz
