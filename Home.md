@@ -12,7 +12,7 @@ https://www.cj02.xyz
 ### 长久在线视频(移动网络,微信,qq)访问地址
 https://www.cjrf.xyz
 
-https://www.cjun.xyz
+https://www.cjur.xyz
 
 
 
