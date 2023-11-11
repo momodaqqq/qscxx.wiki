@@ -32,9 +32,9 @@ https://www.mh60pro.xyz
 
 ***
 ## 被窝动画
-https://www.bwdh60pro.xyz
+https://www.bwdhmz.xyz
 
-https://www.bwdh111.xyz 
+https://www.bwdhmx.xyz 
 ***
 
 ## 小说与音频小说
