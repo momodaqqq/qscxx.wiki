@@ -38,7 +38,7 @@ https://www.hanime7.me
 
 ### 被窝动画(移动网络,微信,qq)访问地址
 
-https://www.bwdh985.xyz 
+https://www.bwdh211.xyz 
 ***
 
 ## 小说与音频小说
