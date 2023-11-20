@@ -33,7 +33,7 @@ https://www.mh60pro.xyz
 https://www.bwdhmc.xyz
 
 https://www.bwdhmv.xyz 
-### H漫画(移动网络,微信,qq)访问地址
+### 被窝动画(移动网络,微信,qq)访问地址
 https://bwqq.xyz
 
 https://bwqw.xyz
