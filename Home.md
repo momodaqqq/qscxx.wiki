@@ -15,7 +15,6 @@ https://www.cjuf.xyz
 https://www.cjud.xyz
 
 
-
 ***
 
 ## H漫画
@@ -29,12 +28,17 @@ https://www.mh90sf.xyz
 https://www.mh60pro.xyz
 
 
-
 ***
 ## 被窝动画
 https://www.bwdhmc.xyz
 
 https://www.bwdhmv.xyz 
+### H漫画(移动网络,微信,qq)访问地址
+https://bwqq.xyz
+
+https://bwqw.xyz
+
+
 ***
 
 ## 小说与音频小说
