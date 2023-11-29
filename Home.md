@@ -29,11 +29,11 @@ https://www.mh60pro.xyz
 
 
 ***
-## 被窝动画
+## 被窝动漫3D
 https://www.bwdhmc.xyz
 
 https://www.bwdhmv.xyz 
-### 被窝动画(移动网络,微信,qq)访问地址
+### 被窝动漫3D(移动网络,微信,qq)访问地址
 https://bwqq.xyz
 
 https://bwqw.xyz
@@ -41,12 +41,12 @@ https://bwqw.xyz
 
 ***
 
-## 小说与音频小说
+## 小说与有声小说
 https://grcom.xyz
 
 https://www.grlive.xyz
 
-### 小说与音频小说(移动网络,微信,qq)访问地址
+### 小说与有声小说(移动网络,微信,qq)访问地址
 
 https://gr985.xyz
 
