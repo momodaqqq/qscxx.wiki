@@ -50,7 +50,7 @@ https://www.grlive.xyz
 
 ### 小说与有声小说(移动网络,微信,qq)访问地址
 
-https://gr985.xyz
+https://gr15pro.xyz
 
 
 发送任意内容邮件到 邮箱一: momodaqqq@gmail.com（摸摸大qqq） 获得即可最新地址！
