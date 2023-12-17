@@ -44,7 +44,7 @@ https://bwqw.xyz
 ***
 
 ## 小说与有声小说
-https://grcom.xyz
+https://grhxs.xyz
 
 https://www.grlive.xyz
 
